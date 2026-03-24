@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cannibal"
+  short_description: "Patch installed Codex app on macOS"
+  default_prompt: "Use $cannibal to inspect, patch, re-sign, relaunch, and resume the installed macOS Codex app."
+
+policy:
+  allow_implicit_invocation: true
